@@ -15,6 +15,10 @@ View your app in AI Studio: https://ai.studio/apps/drive/1bzxrdwAofy3NVe7snsiTrX
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2. Run the app:
    `npm run dev`
+
+## Gemini（AI）機能について
+
+Gemini APIを使ったAI機能（メモからの料金表自動反映）は**廃止済み**です（2026/2/17に画面から削除、2026/12/4に関連コード・依存関係を削除）。
+APIキーの設定は不要です。`.env.local` などにAPIキーを置かないでください。
